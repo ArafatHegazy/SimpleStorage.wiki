@@ -15,7 +15,8 @@ An implementation of the IStorgae interface which uses memeory to simulate a rea
 * Reference the IStorage interface in your application.
 * Use the FileStoage implementation in production. You can also provide your own implementation.
 * Use MemeoryStorage implementation in Unit Tests
+
 # Possible enhancements
 A number of enhancements can be added.
-1. Support streams
-2. Support binary files.
+* Support streams
+* Support binary files.

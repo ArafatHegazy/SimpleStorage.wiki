@@ -18,5 +18,4 @@ An implementation of the IStorgae interface which uses memeory to simulate a rea
 
 # Possible enhancements
 A number of enhancements can be added.
-* Support streams
 * Support binary files.
